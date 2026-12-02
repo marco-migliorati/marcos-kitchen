@@ -21,6 +21,7 @@ Rather than keeping scattered notes and copies, I use Git to track those changes
 - [Sourdough Pan Loaf](breads/sourdough-pan-loaf.md) - ⭐ Gold Star
 - [Sourdough Pizza Dough](breads/sourdough-pizza-dough.md) - ⭐ Gold Star
 - [Sourdough Schiacciata](breads/sourdough-schiacciata.md) - 🧪 Testing
+- [Tuscan Schiacciata (Commercial Yeast)](breads/schiacciata.md) - 🧪 Testing
 
 ## Breakfast
 

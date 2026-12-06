@@ -1,7 +1,7 @@
 # Smoked Ribeyes with a Flat-Top Sear
 
 **Status:** 🧪 Testing  
-**Last Tested:** Pending confirmation  
+**Last Tested:** 2026-12-08  
 **Yield:** One serving per steak  
 **Category:** Smoker
 

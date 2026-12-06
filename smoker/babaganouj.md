@@ -1,7 +1,6 @@
 # Babaganouj
 
 **Status:** ⭐ Gold Star  
-**Last Tested:** 2026-09-20  
 **Yield:** About 2 cups  
 **Category:** Sides & Salads
 

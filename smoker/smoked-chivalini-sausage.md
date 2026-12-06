@@ -1,6 +1,6 @@
 # Smoked Chivalini Sausage
 
-**Status:** 🧪 Testing  
+**Status:** ⭐ Gold Star  
 **Category:** Mains  
 **Equipment:** Smoker and meat thermometer
 

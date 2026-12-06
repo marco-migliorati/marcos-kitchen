@@ -1,6 +1,6 @@
 # Traeger Lemon-Paprika Smoked Chicken
 
-**Status:** 🧪 Testing  
+**Status:** ⭐ Gold Star  
 **Yield:** 2 whole chickens, approximately 5 lb each  
 **Category:** Mains  
 **Cook time:** About 2–3 hours, plus 15 minutes to rest  

@@ -66,6 +66,16 @@ No overnight preparation needed. Baking powder and baking soda provide the lift,
 5. Rest for 5–10 minutes. The batter should be thick but pourable. If needed, gently fold in extra buttermilk 1 tablespoon at a time.
 6. Portion approximately 1/4 cup per pancake. Flip when bubbles open and the edges begin to set. Cook the second side until golden and the center is cooked through.
 
+## Yogurt and milk option
+
+Use plain, unsweetened yogurt thinned with milk in place of the buttermilk in either version. Whisk together before adding it to the sponge or batter.
+
+For each 1 cup of buttermilk, start with:
+- **Regular yogurt:** 3/4 cup yogurt plus 1/4 cup milk.
+- **Greek yogurt:** 2/3 cup yogurt plus 1/3 cup milk.
+
+Make enough of the mixture, then weigh out **454 g for the overnight version** or **360 g for the same-day version**. Yogurt thickness varies; add a little more milk if needed to reach a pourable, buttermilk-like consistency. Keep the remaining ingredients, including the baking soda and baking powder where listed, unchanged.
+
 ## Cooking notes for either option
 
 - Allow approximately 2–3 minutes on the first side and 1–2 minutes on the second. Adjust the heat as needed.

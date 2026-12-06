@@ -1,6 +1,6 @@
 # Chicken Tinga
 
-**Status:** 🧪 Testing  
+**Status:**  ⭐ Gold Star  
 **Category:** Mains  
 **Yield:** About 8 crunchwraps, using roughly ½ cup of filling each.
 

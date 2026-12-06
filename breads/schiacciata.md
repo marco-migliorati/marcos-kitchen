@@ -2,7 +2,7 @@
 
 Traditional Tuscan flatbread with a crispy, olive-oil-rich crust and a soft, airy interior. Ideal for Italian sandwiches.
 
-**Status:** 🧪 Testing  
+**Status:**  ⭐ Gold Star 
 **Last Tested:** Not yet tested  
 **Yield:** One 13 × 18-inch half-sheet pan  
 **Category:** Breads  

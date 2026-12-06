@@ -68,13 +68,14 @@ No overnight preparation needed. Baking powder and baking soda provide the lift,
 
 ## Yogurt and milk option
 
-Use plain, unsweetened yogurt thinned with milk in place of the buttermilk in either version. Whisk together before adding it to the sponge or batter.
+Use plain, unsweetened yogurt thinned with milk in place of the buttermilk. Choose one mixture for your version and whisk it together before adding it to the sponge or batter. All amounts below are in grams.
 
-For each 1 cup of buttermilk, start with:
-- **Regular yogurt:** 3/4 cup yogurt plus 1/4 cup milk.
-- **Greek yogurt:** 2/3 cup yogurt plus 1/3 cup milk.
+| Version | Buttermilk replaced | Regular yogurt + milk | Greek yogurt + milk |
+| --- | --- | --- | --- |
+| Overnight | 454 g | 340 g yogurt + 114 g milk | 303 g yogurt + 151 g milk |
+| Same-day | 360 g | 270 g yogurt + 90 g milk | 240 g yogurt + 120 g milk |
 
-Make enough of the mixture, then weigh out **454 g for the overnight version** or **360 g for the same-day version**. Yogurt thickness varies; add a little more milk if needed to reach a pourable, buttermilk-like consistency. Keep the remaining ingredients, including the baking soda and baking powder where listed, unchanged.
+These are starting amounts. Yogurt thickness varies; add a little more milk if needed to reach a pourable, buttermilk-like consistency. Keep the remaining ingredients, including the baking soda and baking powder where listed, unchanged.
 
 ## Cooking notes for either option
 

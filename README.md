@@ -21,11 +21,11 @@ Rather than keeping scattered notes and copies, I use Git to track those changes
 - [Sourdough Pan Loaf](breads/sourdough-pan-loaf.md) - ⭐ Gold Star
 - [Sourdough Pizza Dough](breads/sourdough-pizza-dough.md) - ⭐ Gold Star
 - [Sourdough Schiacciata](breads/sourdough-schiacciata.md) - 🧪 Testing
-- [Tuscan Schiacciata (Commercial Yeast)](breads/schiacciata.md) - ⭐ Gold Star
+- [Tuscan Schiacciata (Commercial Yeast)](breads/schiacciata.md) - 🧪 Testing
 
 ## Breakfast
 
-- [Buttermilk Sourdough Discard Pancakes](breakfast/buttermilk-sourdough-discard-pancakes.md) - ⭐ Gold Star; overnight or same-day, with yogurt and milk substitutions measured in grams
+- [Buttermilk Sourdough Discard Pancakes](breakfast/buttermilk-sourdough-discard-pancakes.md) - 🧪 Testing; overnight or same-day, with yogurt and milk substitutions measured in grams
 
 ## Cocktails
 
@@ -45,7 +45,7 @@ Rather than keeping scattered notes and copies, I use Git to track those changes
 - [Carbonara](mains/carbonara.md) - ⭐ Gold Star
 - [Chana Masala with Instant Pot Onion Masala](mains/chana-masala-with-onion-masala.md) - ⭐ Gold Star
 - [Chicken Piccata](mains/chicken-piccata.md) - ⭐ Gold Star
-- [Chicken Tinga](mains/chicken-tinga.md) - ⭐ Gold Star
+- [Chicken Tinga](mains/chicken-tinga.md) - 🧪 Testing
 - [Cold-Pan Salmon](mains/cold-pan-salmon.md) - ✅ Approved
 - [Cornflake-Crusted Chicken Parmesan](mains/cornflake-crusted-chicken-parmesan.md) - ⭐ Gold Star
 - [Creamy Fettuccine Alfredo](mains/alfredo-sauce.md) - ⭐ Gold Star
@@ -54,10 +54,8 @@ Rather than keeping scattered notes and copies, I use Git to track those changes
 - [Hawaiian Pineapple Grilled Chicken](mains/hawaiian-pineapple-chicken.md) - ⭐ Gold Star
 - [Lasagna with Béchamel](mains/lasagna.md) - ⭐ Gold Star
 - [Mama Marco's Turkey Meatballs](mains/mama-marcos-turkey-meatballs.md) - ⭐ Gold Star
-- [Smoked Chivalini Sausage](mains/smoked-chivalini-sausage.md) - ⭐ Gold Star
 - [Spaghetti Aglio, Olio e Peperoncino](mains/spaghetti-aglio-olio-e-peperoncino.md) - 🧪 Testing
 - [Tavuk Şiş](mains/tavuk-sis.md) - ⭐ Gold Star
-- [Traeger Lemon-Paprika Smoked Chicken](mains/traeger-lemon-paprika-smoked-chicken.md) - ⭐ Gold Star
 - [Turkey Meatloaf (ATK-Inspired)](mains/turkey-meatloaf-atk.md) - ⭐ Gold Star
 
 ## Pickling & Salting
@@ -77,7 +75,6 @@ Rather than keeping scattered notes and copies, I use Git to track those changes
 
 ## Sides
 
-- [Babaganouj](sides/babaganouj.md) - ⭐ Gold Star
 - [Brazilian Vinagrete](sides/brazilian-vinagrete.md) - ⭐ Gold Star
 - [Cuban Yellow Rice](sides/cuban-yellow-rice.md) - ⭐ Gold Star
 - [Fire-Roasted Vinegar Peppers](sides/fire-roasted-vinegar-peppers.md) - ⭐ Gold Star
@@ -87,6 +84,13 @@ Rather than keeping scattered notes and copies, I use Git to track those changes
 - [Solomonov-Style Hummus](sides/solomonov-style-hummus.md) - ⭐ Gold Star
 - [Water-First Sautéed Mushrooms](sides/water-first-sauteed-mushrooms.md) - ⭐ Gold Star
 - [Whipped Feta with Pistachios](sides/whipped-feta-with-pistachios.md) - ⭐ Gold Star
+
+## Smoker
+
+- [Babaganouj](smoker/babaganouj.md) - ⭐ Gold Star
+- [Lemon-Paprika Smoked Chicken](smoker/lemon-paprika-smoked-chicken.md) - 🧪 Testing
+- [Smoked Chivalini Sausage](smoker/smoked-chivalini-sausage.md) - ⭐ Gold Star
+- [Smoked Ribeyes with a Flat-Top Sear](smoker/smoked-ribeyes.md) - 🧪 Testing
 
 ## Soups
 

@@ -25,7 +25,7 @@ Rather than keeping scattered notes and copies, I use Git to track those changes
 
 ## Breakfast
 
-- [Buttermilk Sourdough Discard Pancakes](breakfast/buttermilk-sourdough-discard-pancakes.md) - 🧪 Testing; overnight or same-day, with a yogurt and milk option
+- [Buttermilk Sourdough Discard Pancakes](breakfast/buttermilk-sourdough-discard-pancakes.md) - 🧪 Testing; overnight or same-day, with yogurt and milk substitutions measured in grams
 
 ## Cocktails
 

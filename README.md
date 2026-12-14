@@ -111,6 +111,10 @@ Rather than keeping scattered notes and copies, I use Git to track those changes
 
 - [Basic Git CLI Commands](docs/basic-git-commands.md)
 
+## Shopping Guides
+
+- [Choosing Fruits and Vegetables](guides/choosing-fruits-and-vegetables.md)
+
 ## Techniques
 
 - [Traeger Flatrock Cleaning & Maintenance](techniques/traeger-flatrock-cleaning.md)

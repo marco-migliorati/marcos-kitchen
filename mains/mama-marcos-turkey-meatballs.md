@@ -61,10 +61,12 @@ Keeping the turkey cold made the mixture easier to portion and shape during test
 
 ### 3. Mix the Meatballs
 
-1. Add the egg, Parmigiano Reggiano, garlic, parsley, olive oil, salt, pepper, and optional lemon zest to the panade.
-2. Mix until the seasonings are evenly distributed.
-3. Take the chilled turkey from the refrigerator and fold it gently into the panade mixture until just combined.
+1. In a separate bowl, combine the egg, Parmigiano Reggiano, garlic, parsley, olive oil, salt, pepper, and optional lemon zest.
+2. Add the egg and seasoning mixture to the prepared panade. Mix thoroughly until evenly distributed.
+3. After the 15-minute baking soda treatment, take the chilled turkey from the refrigerator and add it last, folding it gently into the combined panade and seasoning mixture.
 4. Stop mixing as soon as the ingredients are incorporated. The mixture should be moist and cohesive, not stiff.
+
+**Mixing order:** Egg and seasonings + panade first; chilled turkey last. This minimizes handling of the meat and helps keep the meatballs tender.
 
 ### 4. Scoop, Chill, and Shape
 

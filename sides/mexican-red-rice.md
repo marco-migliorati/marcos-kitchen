@@ -1,6 +1,6 @@
 # Mexican Red Rice (Arroz Rojo)
 
-**Status:** ✅ Approved  
+**Status:** ⭐ Gold Star  
 **Last Tested:** 2026-12-27  
 **Yield:** Based on 1 cup of dry rice  
 **Category:** Sides

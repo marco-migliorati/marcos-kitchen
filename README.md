@@ -82,7 +82,7 @@ Rather than keeping scattered notes and copies, I use Git to track those changes
 - [Fire-Roasted Vinegar Peppers](sides/fire-roasted-vinegar-peppers.md) - ⭐ Gold Star
 - [Horiatiki Salad](sides/horiatiki-salad.md) - ⭐ Gold Star
 - [Mashed Butternut Squash](sides/mashed-butternut-squash.md) - ⭐ Gold Star
-- [Mexican Red Rice (Arroz Rojo)](sides/mexican-red-rice.md) - ✅ Approved
+- [Mexican Red Rice (Arroz Rojo)](sides/mexican-red-rice.md) - ⭐ Gold Star
 - [Pimento Cheese](sides/pimento-cheese.md) - ⭐ Gold Star
 - [Solomonov-Style Hummus](sides/solomonov-style-hummus.md) - ⭐ Gold Star
 - [Water-First Sautéed Mushrooms](sides/water-first-sauteed-mushrooms.md) - ⭐ Gold Star
